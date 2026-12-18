@@ -16,17 +16,17 @@ Hastaların demografik ve klinik verilerini kullanarak inme (`stroke`) riskini t
 - Eşik ayarı (`0.30`) ve yanlış tahmin edilen 5 hastanın incelenmesi
 
 ## Grafikler
-[eda_grafikleri.png]
-[ozellik_onemi.png]
+![eda_grafikleri.png]
+![ozellik_onemi.png]
 
 ## Sonuç Tablosu
-=== TÜM DENEYLERİN ÖZET TABLOSU ===
-                                            Deney  Doğruluk  Duyarlılık  Özgüllük  Yakalanan Hasta  Kaçırılan Hasta
-          1. Deney: Lojistik Regresyon (Baseline)    0.9521        0.02    1.0000                1               49
-          2. Deney: Lojistik Regresyon (Balanced)    0.7456        0.80    0.7428               40               10
-                 3. Deney: Karar Ağacı (Balanced)    0.9315        0.10    0.9743                5               45
-               4. Deney: Random Forest (Balanced)    0.9374        0.10    0.9805                5               45
-5. Deney: Lojistik Regresyon (Balanced, Eşik=0.3)    0.6106        0.84    0.5988               42                8
+| Deney | Doğruluk | Duyarlılık | Özgüllük | Yakalanan Hasta | Kaçırılan Hasta |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| 1. Deney: Lojistik Regresyon (Baseline) | 0.9521 | 0.02 | 1.0000 | 1 | 49 |
+| 2. Deney: Lojistik Regresyon (Balanced) | 0.7456 | 0.80 | 0.7428 | 40 | 10 |
+| 3. Deney: Karar Ağacı (Balanced) | 0.9315 | 0.10 | 0.9743 | 5 | 45 |
+| 4. Deney: Random Forest (Balanced) | 0.9374 | 0.10 | 0.9805 | 5 | 45 |
+| 5. Deney: Lojistik Regresyon (Balanced, Eşik=0.3) | 0.6106 | 0.84 | 0.5988 | 42 | 8 |
 
 
 ## Karışıklık Matrisi Yorumu
